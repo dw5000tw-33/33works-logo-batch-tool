@@ -15,7 +15,8 @@ A free batch image tool built from a real-world workflow for adding logos, water
 
 Current stable release: **V3.1.0**
 
-> **Version status:** The public download is still V3.1.0. A V3.2.0-preview R02 security-fix candidate has been packaged, but it has not been released as a stable version. This page's download link still points to V3.1.0.\n> If this tool saves you time, please star the repository so other people who need batch logo placement can find it.
+> **Version status:** The public download is still V3.1.0. A V3.2.0-preview R02 security-fix candidate has been packaged, but it has not been released as a stable version. This page's download link still points to V3.1.0.
+> If this tool saves you time, please star the repository so other people who need batch logo placement can find it.
 
 [⬇️ Download V3.1.0](https://raw.githubusercontent.com/dw5000tw-33/33works-logo-batch-tool/main/downloads/33_Works_Logo_Batch_Tool_V3.1.0.zip)
 
