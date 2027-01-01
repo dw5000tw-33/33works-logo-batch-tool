@@ -13,7 +13,9 @@
 
 ## 下載
 
-目前正式版本為 **V3.1.0**。\n\n> **版本狀態：**目前公開下載仍是 V3.1.0。V3.2.0-preview 的 R02 安全修正候選包已整理，尚未發布為正式版本；本頁下載連結仍指向 V3.1.0。
+目前正式版本為 **V3.1.0**。
+
+> **版本狀態：**目前公開下載仍是 V3.1.0。V3.2.0-preview 的 R02 安全修正候選包已整理，尚未發布為正式版本；本頁下載連結仍指向 V3.1.0。
 
 [⬇️ 直接下載 V3.1.0 工具包](https://raw.githubusercontent.com/dw5000tw-33/33works-logo-batch-tool/main/downloads/33_Works_Logo_Batch_Tool_V3.1.0.zip)
 
