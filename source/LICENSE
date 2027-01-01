@@ -1,0 +1,12 @@
+33 Works Logo Batch Tool — 使用授權 / Usage License
+Version 3.2.0
+
+33 Works 免費提供本工具中由我們擁有完整權利的程式本體，供個人及商業用途製作圖片。使用者須自行確認輸入及輸出圖片、Logo、商標和其他素材的使用權。
+
+對於我們擁有完整權利的程式本體，本授權不另行授權重新散布、改作或轉售。既有已授予的權利及第三方元件各自適用的授權不受影響。本工具不是以此授權聲稱開源。
+
+33 Works grants free use of the program portions in which we hold full rights, for producing images for personal and commercial purposes. Users must ensure that they have the appropriate rights to use input and output images, logos, trademarks and other materials.
+
+For the program portions in which we hold full rights, this license does not grant additional permission to redistribute, create derivative versions, or resell the program. Previously granted rights and the licenses applicable to third-party components are preserved. This license does not claim that the tool is open source.
+
+第三方依賴 / Third-party dependencies: Pillow (MIT-CMU), separately installed, not bundled: https://github.com/python-pillow/Pillow/blob/main/LICENSE

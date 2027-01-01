@@ -1,0 +1,12 @@
+{
+  "position": "bottom_center",
+  "logo_size": 18.0,
+  "margin": 2.5,
+  "opacity": 100.0,
+  "offset_x": 0.0,
+  "offset_y": 0.0,
+  "output_name": "批次圖片",
+  "output_format": "keep",
+  "logo_path": "",
+  "language": "zh"
+}
